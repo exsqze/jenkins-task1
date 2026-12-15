@@ -3,6 +3,7 @@ pipeline {
 	
 	environment {
 		APP_PORT = '9090'
+		JAVA_HOME = '/usr/lib/jvm/java-17-openjdk-amd64'
 	}
 
 	stages {
